@@ -25,7 +25,9 @@ app = FastAPI(
 # For this beginner project, we allow all origins to keep things simple.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=[
+        "https://eventhub-tejaswi-2026.netlify.app"
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
