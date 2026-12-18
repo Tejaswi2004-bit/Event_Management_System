@@ -10,7 +10,7 @@
 // 1. Backend API base URL
 // -----------------------------
 // Change this if your FastAPI server runs on a different address.
-const API_BASE_URL = "https://eventhub-backend-rrxi.onrender.com";
+const API_BASE_URL = "https://event-management-system-1chq.onrender.com";
 
 // -----------------------------
 // 2. Token helper functions
